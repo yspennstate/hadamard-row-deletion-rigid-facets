@@ -8,7 +8,7 @@ Briggs, Feng and Wells (Facets in the Vietoris-Rips complexes of hypercubes, Exp
 
 ## Contents
 
-- `paper/main.tex`, `paper/main.pdf`: the paper.
+- `paper/main.tex`, [`paper/main.pdf`](paper/main.pdf) ([Zenodo version](https://doi.org/10.5281/zenodo.24547314)): the paper.
 - `code/switched_sylvester_check.py`: Theorem 1.1(b). Builds the switched Sylvester matrix of order N = 8 to 1024, checks that it is a normalized Hadamard matrix (exhaustively up to N = 256), deletes k = 3, 4, 5 rows and checks the four adjoinable words; the plain Sylvester matrix is run as a control and fails at every (N, k). Run `python3 switched_sylvester_check.py`; a few minutes.
 - `code/paley_check.py`: Theorem 1.1(a) and Remark 3.3 on the normalized Paley matrices of orders 12 and 20, by exhaustive search over the truncated cube. Needs numpy; about a minute.
 - `code/fibre_check.py`: Lemma 4.1 (the sets A and B) and the antipodal-fibre construction of Theorem 1.2 for L = 1, 2, 3. Under a minute.
